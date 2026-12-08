@@ -1,0 +1,19 @@
+{
+  "name": "security-practice",
+  "version": "1.0.0",
+  "description": "Snyk Security Analysis Practice",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "KusouSAIKI11",
+  "license": "ISC",
+  "private": true,
+  "dependencies": {
+    "express": "4.17.1",
+    "axios": "0.21.1",
+    "lodash": "4.17.15",
+    "jsonwebtoken": "8.5.1",
+    "moment": "2.29.1"
+  }
+}
